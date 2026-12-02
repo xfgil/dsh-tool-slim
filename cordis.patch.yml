@@ -1,0 +1,5 @@
+- insert:
+    - id: tool-slim
+      name: dsh-tool-slim
+      config:
+        enabled: true
