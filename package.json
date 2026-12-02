@@ -1,0 +1,48 @@
+{
+  "name": "dsh-tool-slim",
+  "version": "0.1.0",
+  "description": "按会话裁掉用不上的工具：用一个可编辑的名单，把指定工具从主对话的工具清单里划掉，注册、插件和服务一律不动。Slim the tool catalog per session with an editable deny list.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "harness",
+    "plugin",
+    "tools",
+    "restrict",
+    "context"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xfgil/dsh-tool-slim.git"
+  },
+  "homepage": "https://github.com/xfgil/dsh-tool-slim#readme",
+  "bugs": {
+    "url": "https://github.com/xfgil/dsh-tool-slim/issues"
+  },
+  "author": "xfgil",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node test/selftest.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
